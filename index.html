@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Maritime Knowledge Indonesia — pusat belajar maritim bilingual untuk pelaut dan calon pelaut.">
+<title>Maritime Knowledge Indonesia</title>
+<style>
+:root{--navy:#071b2d;--navy2:#0d2b43;--blue:#147ca6;--gold:#e8b85b;--ink:#172b3a;--muted:#617384;--paper:#f4f7f9;--white:#fff;--line:#dce5eb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;border-bottom:1px solid #ffffff20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:72px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.2px}.logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,var(--gold),#fff0c7);display:grid;place-items:center;color:var(--navy);font-size:21px}
+nav{display:flex;gap:22px;align-items:center;font-size:14px;color:#d9e5ed}nav a:hover{color:var(--gold)}
+.actions{display:flex;gap:8px;align-items:center}.btn{border:0;border-radius:10px;padding:11px 16px;font-weight:700;cursor:pointer;background:var(--gold);color:var(--navy)}.btn.outline{background:transparent;color:white;border:1px solid #ffffff55}.btn.blue{background:var(--blue);color:white}
+.hero{background:radial-gradient(circle at 78% 25%,#1a5270 0,#0b2b43 34%,#071b2d 72%);color:white;padding:76px 0 68px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff18;border-radius:50%;right:-100px;top:-90px;box-shadow:0 0 0 38px #ffffff08,0 0 0 78px #ffffff06}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center;position:relative;z-index:1}
+.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.08;margin:14px 0 18px;letter-spacing:-1.5px}.hero p{font-size:17px;color:#d4e1e9;max-width:610px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.ship-art{min-height:275px;border:1px solid #ffffff25;border-radius:24px;background:linear-gradient(155deg,#164866aa,#071b2d99),linear-gradient(0deg,#0b263b,#1c5a79);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.ship-art:before{content:"";position:absolute;left:-5%;right:-5%;bottom:22px;height:70px;background:#ffffff12;transform:skewY(-5deg);border-top:1px solid #ffffff33}
+.ship{font-size:104px;filter:drop-shadow(0 18px 14px #0008);z-index:1}.ship-caption{position:absolute;bottom:17px;right:20px;color:#d9e8ef;font-size:11px;letter-spacing:2px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:-28px;position:relative;z-index:2}
+.stat{background:white;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:0 8px 25px #0b263b0a}.stat strong{display:block;font-size:22px;color:var(--navy)}.stat span{font-size:12px;color:var(--muted)}
+section{padding:68px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:25px}.section-head h2{font-size:30px;line-height:1.2;margin:7px 0}.section-head p{color:var(--muted);margin:0;max-width:550px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:22px;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 14px 28px #0b263b10}.card-icon{width:45px;height:45px;border-radius:13px;background:#e7f2f7;color:var(--blue);display:grid;place-items:center;font-size:22px}.card h3{margin:15px 0 7px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin:0 0 16px}.meta{font-size:12px;color:var(--blue);font-weight:800}
+.searchbar{display:flex;gap:10px;margin:20px 0 24px}.searchbar input{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:11px;font:inherit;background:white}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}.feature{background:var(--navy2);color:white;border-radius:20px;padding:30px}.feature p{color:#d1e0e8}.feature .eyebrow{color:var(--gold)}.feature ul{padding-left:20px;color:#e4edf2}.feature li{margin:8px 0}
+.resource{background:white;border:1px solid var(--line);border-radius:20px;padding:26px}.resource-row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.resource-row:last-child{border:0}.tag{font-size:11px;font-weight:800;padding:4px 8px;border-radius:99px;background:#fff2d7;color:#835a0d;white-space:nowrap}
+.callout{background:#e8f2f6;border:1px solid #d3e5ed;border-radius:18px;padding:24px;display:flex;justify-content:space-between;gap:20px;align-items:center}.callout p{margin:5px 0 0;color:var(--muted)}
+footer{background:var(--navy);color:#d6e3eb;padding:38px 0}.foot{display:flex;justify-content:space-between;gap:25px;align-items:center}.foot small{color:#9fb4c2}
+.hidden{display:none!important}.empty{color:var(--muted);padding:20px;text-align:center;grid-column:1/-1}
+@media(max-width:800px){nav{display:none}.hero-grid,.split{grid-template-columns:1fr}.ship-art{min-height:210px}.cards{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:1fr 1fr 1fr}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:560px){.hero{padding:55px 0}.cards{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:12px}.stat strong{font-size:18px}.stat span{font-size:10px}.foot,.callout{align-items:flex-start;flex-direction:column}.brand{font-size:13px}.actions .btn{padding:9px 11px;font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#"><span class="logo">⚓</span><span>MARITIME KNOWLEDGE<br><small style="font-weight:500;color:#b8cbd7;letter-spacing:1.5px">INDONESIA</small></span></a>
+  <nav><a href="#materi" data-id="navCourses">Materi</a><a href="#perpustakaan" data-id="navLibrary">Perpustakaan</a><a href="#tentang" data-id="navAbout">Tentang</a></nav>
+  <div class="actions"><button class="btn outline" id="langBtn" type="button">EN</button><a class="btn" href="#materi" data-id="start">Mulai belajar</a></div>
+ </div>
+</header>
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow" data-id="eyebrow">Belajar maritim, lebih mudah</div>
+   <h1 data-id="heroTitle">Pengetahuan maritim untuk perjalanan yang lebih aman.</h1>
+   <p data-id="heroText">Pusat belajar maritim bilingual untuk pelaut dan calon pelaut. Pelajari aturan, istilah, keselamatan, dan pengetahuan kapal dalam satu tempat.</p>
+   <div class="hero-buttons"><a class="btn" href="#materi" data-id="explore">Jelajahi materi</a><a class="btn outline" href="#perpustakaan" data-id="libraryBtn">Lihat perpustakaan</a></div>
+  </div>
+  <div class="ship-art"><div class="ship">🚢</div><div class="ship-caption">LEARN • NAVIGATE • STAY SAFE</div></div>
+ </div>
+</section>
+<div class="wrap stats">
+ <div class="stat"><strong>01</strong><span data-id="stat1">Satu pusat pembelajaran</span></div>
+ <div class="stat"><strong>ID / EN</strong><span data-id="stat2">Dua bahasa</span></div>
+ <div class="stat"><strong>24/7</strong><span data-id="stat3">Belajar sesuai waktu Anda</span></div>
+</div>
+<section id="materi">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow" data-id="learn">Mulai dari dasar</div><h2 data-id="courseTitle">Jelajahi materi pembelajaran</h2><p data-id="courseSub">Pilih topik yang ingin kamu pelajari. Materi akan dikembangkan secara bertahap.</p></div></div>
+  <div class="searchbar"><input id="search" type="search" placeholder="Cari materi, misalnya COLREG..." aria-label="Cari materi"></div>
+  <div class="cards" id="courseCards">
+   <article class="card" data-search="p2tl peraturan pencegahan tubrukan laut collision regulations"><div class="card-icon">🧭</div><div class="meta">NAVIGATION</div><h3 data-id="c1t">P2TL / COLREG</h3><p data-id="c1p">Pengenalan aturan pencegahan tubrukan di laut, termasuk pengamatan dan tindakan menghindar.</p><a href="#perpustakaan" class="meta" data-id="read">Lihat materi →</a></article>
+   <article class="card" data-search="harbour tug tugboat komunikasi perintah kapal tunda"><div class="card-icon">🚢</div><div class="meta">TUG OPERATIONS</div><h3 data-id="c2t">Harbour Tug</h3><p data-id="c2p">Istilah, komunikasi, peran, dan pengenalan operasi kapal tunda di pelabuhan.</p><a href="#perpustakaan" class="meta" data-id="read">Lihat materi →</a></article>
+   <article class="card" data-search="safety keselamatan alat pelindung diri emergency"><div class="card-icon">🦺</div><div class="meta">SAFETY</div><h3 data-id="c3t">Keselamatan Kapal</h3><p data-id="c3p">Pengenalan keselamatan kerja, perlengkapan darurat, dan budaya keselamatan di kapal.</p><a href="#perpustakaan" class="meta" data-id="read">Lihat materi →</a></article>
+   <article class="card" data-search="english maritime bahasa inggris komunikasi istilah"><div class="card-icon">🌐</div><div class="meta">LANGUAGE</div><h3 data-id="c4t">English for Seafarers</h3><p data-id="c4p">Kosakata dan frasa bahasa Inggris yang umum digunakan dalam lingkungan maritim.</p><a href="#perpustakaan" class="meta" data-id="read">Lihat materi →</a></article>
+   <article class="card" data-search="deck equipment peralatan geladak jangkar tali"><div class="card-icon">⚙️</div><div class="meta">SHIP KNOWLEDGE</div><h3 data-id="c5t">Peralatan Kapal</h3><p data-id="c5p">Mengenal fungsi umum peralatan geladak, mesin, dan perlengkapan kapal.</p><a href="#perpustakaan" class="meta" data-id="read">Lihat materi →</a></article>
+   <article class="card" data-search="seamanship pelaut dasar istilah navigasi"><div class="card-icon">📘</div><div class="meta">SEAMANSHIP</div><h3 data-id="c6t">Dasar Kepelautan</h3><p data-id="c6p">Istilah, tugas, dan pengetahuan dasar untuk memahami kehidupan kerja di kapal.</p><a href="#perpustakaan" class="meta" data-id="read">Lihat materi →</a></article>
+  </div>
+  <p class="empty hidden" id="empty" data-id="empty">Materi tidak ditemukan. Coba kata kunci lain.</p>
+ </div>
+</section>
+<section id="perpustakaan" style="background:#edf2f5">
+ <div class="wrap split">
+  <div class="feature">
+   <div class="eyebrow" data-id="libraryEyebrow">Perpustakaan digital</div>
+   <h2 data-id="libraryTitle">Belajar dari referensi yang tersusun.</h2>
+   <p data-id="libraryText">Tempat untuk mengumpulkan ringkasan, glosarium, lembar belajar, dan panduan yang dapat dibaca kembali.</p>
+   <ul><li data-id="lib1">Ringkasan aturan dan istilah</li><li data-id="lib2">Materi bilingual Indonesia–Inggris</li><li data-id="lib3">Unduhan PDF saat materi tersedia</li></ul>
+   <span class="tag" data-id="coming">Konten sedang disiapkan</span>
+  </div>
+  <div class="resource">
+   <h3 data-id="resourceTitle">Koleksi materi</h3>
+   <div class="resource-row"><div><strong>P2TL / COLREG</strong><br><small data-id="r1">Aturan dan ringkasan belajar</small></div><span class="tag" data-id="planned">Direncanakan</span></div>
+   <div class="resource-row"><div><strong>Harbour Tug Vocabulary</strong><br><small data-id="r2">Istilah dan komunikasi tug</small></div><span class="tag" data-id="planned">Direncanakan</span></div>
+   <div class="resource-row"><div><strong>Maritime English</strong><br><small data-id="r3">Glosarium dua bahasa</small></div><span class="tag" data-id="planned">Direncanakan</span></div>
+   <div class="resource-row"><div><strong>Safety Basics</strong><br><small data-id="r4">Pengenalan keselamatan kapal</small></div><span class="tag" data-id="planned">Direncanakan</span></div>
+  </div>
+ </div>
+</section>
+<section id="tentang">
+ <div class="wrap">
+  <div class="callout"><div><div class="eyebrow" data-id="aboutEyebrow">Tentang platform</div><h2 style="margin:5px 0" data-id="aboutTitle">Dibangun untuk membantu proses belajar.</h2><p data-id="aboutText">Maritime Knowledge Indonesia adalah proyek edukasi independen. Materi bukan pengganti pelatihan resmi, prosedur perusahaan, publikasi nautika, atau regulasi yang berlaku.</p></div><a class="btn blue" href="#materi" data-id="backCourses">Lihat topik</a></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><div class="brand"><span class="logo">⚓</span><span>MARITIME KNOWLEDGE INDONESIA</span></div><small>© 2026 Maritime Knowledge Indonesia · <span data-id="footer">Belajar dengan aman dan bertanggung jawab.</span></small></div></footer>
+<script>
+const translations={
+id:{navCourses:"Materi",navLibrary:"Perpustakaan",navAbout:"Tentang",start:"Mulai belajar",eyebrow:"Belajar maritim, lebih mudah",heroTitle:"Pengetahuan maritim untuk perjalanan yang lebih aman.",heroText:"Pusat belajar maritim bilingual untuk pelaut dan calon pelaut. Pelajari aturan, istilah, keselamatan, dan pengetahuan kapal dalam satu tempat.",explore:"Jelajahi materi",libraryBtn:"Lihat perpustakaan",stat1:"Satu pusat pembelajaran",stat2:"Dua bahasa",stat3:"Belajar sesuai waktu Anda",learn:"Mulai dari dasar",courseTitle:"Jelajahi materi pembelajaran",courseSub:"Pilih topik yang ingin kamu pelajari. Materi akan dikembangkan secara bertahap.",c1t:"P2TL / COLREG",c1p:"Pengenalan aturan pencegahan tubrukan di laut, termasuk pengamatan dan tindakan menghindar.",c2t:"Harbour Tug",c2p:"Istilah, komunikasi, peran, dan pengenalan operasi kapal tunda di pelabuhan.",c3t:"Keselamatan Kapal",c3p:"Pengenalan keselamatan kerja, perlengkapan darurat, dan budaya keselamatan di kapal.",c4t:"English for Seafarers",c4p:"Kosakata dan frasa bahasa Inggris yang umum digunakan dalam lingkungan maritim.",c5t:"Peralatan Kapal",c5p:"Mengenal fungsi umum peralatan geladak, mesin, dan perlengkapan kapal.",c6t:"Dasar Kepelautan",c6p:"Istilah, tugas, dan pengetahuan dasar untuk memahami kehidupan kerja di kapal.",read:"Lihat materi →",empty:"Materi tidak ditemukan. Coba kata kunci lain.",libraryEyebrow:"Perpustakaan digital",libraryTitle:"Belajar dari referensi yang tersusun.",libraryText:"Tempat untuk mengumpulkan ringkasan, glosarium, lembar belajar, dan panduan yang dapat dibaca kembali.",lib1:"Ringkasan aturan dan istilah",lib2:"Materi bilingual Indonesia–Inggris",lib3:"Unduhan PDF saat materi tersedia",coming:"Konten sedang disiapkan",resourceTitle:"Koleksi materi",r1:"Aturan dan ringkasan belajar",r2:"Istilah dan komunikasi tug",r3:"Glosarium dua bahasa",r4:"Pengenalan keselamatan kapal",planned:"Direncanakan",aboutEyebrow:"Tentang platform",aboutTitle:"Dibangun untuk membantu proses belajar.",aboutText:"Maritime Knowledge Indonesia adalah proyek edukasi independen. Materi bukan pengganti pelatihan resmi, prosedur perusahaan, publikasi nautika, atau regulasi yang berlaku.",backCourses:"Lihat topik",footer:"Belajar dengan aman dan bertanggung jawab.",search:"Cari materi, misalnya COLREG..."},
+en:{navCourses:"Courses",navLibrary:"Library",navAbout:"About",start:"Start learning",eyebrow:"Maritime learning, made clearer",heroTitle:"Maritime knowledge for a safer voyage.",heroText:"A bilingual learning hub for seafarers and aspiring seafarers. Explore rules, terminology, safety, and ship knowledge in one place.",explore:"Explore courses",libraryBtn:"Open library",stat1:"One learning hub",stat2:"Two languages",stat3:"Learn at your own pace",learn:"Start with the basics",courseTitle:"Explore learning topics",courseSub:"Choose a topic to explore. Learning content will be added progressively.",c1t:"COLREG / P2TL",c1p:"An introduction to collision-prevention rules at sea, including lookout and avoiding action.",c2t:"Harbour Tug",c2p:"Terminology, communications, roles, and an introduction to harbour tug operations.",c3t:"Ship Safety",c3p:"An introduction to workplace safety, emergency equipment, and onboard safety culture.",c4t:"English for Seafarers",c4p:"Common English vocabulary and phrases used in maritime environments.",c5t:"Ship Equipment",c5p:"Learn the general functions of deck equipment, machinery, and shipboard gear.",c6t:"Seamanship Basics",c6p:"Terms, duties, and basic knowledge for understanding life and work at sea.",read:"Explore topic →",empty:"No topics found. Try another keyword.",libraryEyebrow:"Digital library",libraryTitle:"Learn with organised references.",libraryText:"A place for summaries, glossaries, study sheets, and guides you can revisit.",lib1:"Rule and terminology summaries",lib2:"Bilingual Indonesian–English content",lib3:"PDF downloads as content becomes available",coming:"Content in preparation",resourceTitle:"Learning collection",r1:"Rules and study summaries",r2:"Tug terminology and communication",r3:"Bilingual glossary",r4:"Introduction to ship safety",planned:"Planned",aboutEyebrow:"About the platform",aboutTitle:"Built to support your learning journey.",aboutText:"Maritime Knowledge Indonesia is an independent educational project. Its content does not replace formal training, company procedures, nautical publications, or applicable regulations.",backCourses:"Browse topics",footer:"Learn safely and responsibly.",search:"Search topics, e.g. COLREG..."}
+};
+let lang="id";
+const langBtn=document.getElementById("langBtn");
+function setLang(next){lang=next;document.documentElement.lang=next;document.querySelectorAll("[data-id]").forEach(el=>{const key=el.dataset.id;if(translations[next][key])el.textContent=translations[next][key]});document.getElementById("search").placeholder=translations[next].search;langBtn.textContent=next==="id"?"EN":"ID";}
+langBtn.addEventListener("click",()=>setLang(lang==="id"?"en":"id"));
+const search=document.getElementById("search"), cards=[...document.querySelectorAll("#courseCards .card")], empty=document.getElementById("empty");
+search.addEventListener("input",()=>{const q=search.value.toLowerCase().trim();let count=0;cards.forEach(card=>{const match=(card.innerText+" "+card.dataset.search).toLowerCase().includes(q);card.classList.toggle("hidden",!match);if(match)count++});empty.classList.toggle("hidden",count!==0)});
+</script>
+</body>
+</html>
